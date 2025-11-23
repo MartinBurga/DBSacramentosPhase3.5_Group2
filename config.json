@@ -1,0 +1,7 @@
+{
+    "server": "localhost",
+    "database": "SACRAMENTOSDB22",
+    "user": "pythonadmin",
+    "password": "UDLA",
+    "odbc_driver": "ODBC Driver 17 for SQL Server"
+}
